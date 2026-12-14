@@ -1,0 +1,353 @@
+[
+  {
+    "id": "6c6a75b2-d7ed-42c0-85b7-628db4562c3a",
+    "timestamp": "2026-10-26T10:08:05.918Z",
+    "action": "simulation_run",
+    "outcome": "success",
+    "details": {
+      "simulation_id": "17753cbb-d37d-4491-9eb0-095397c1592f",
+      "blocks": 4,
+      "difficulty": 1
+    }
+  },
+  {
+    "id": "4a68ba4d-a30e-4c61-bbe0-4361644c2eab",
+    "timestamp": "2026-10-26T10:08:14.527Z",
+    "action": "verify",
+    "outcome": "success",
+    "details": {
+      "blocks_checked": 5,
+      "errors": 0
+    }
+  },
+  {
+    "id": "e97a5e75-c3e4-4938-9033-02af2dcc13d3",
+    "timestamp": "2026-10-26T10:08:27.162Z",
+    "action": "verify",
+    "outcome": "success",
+    "details": {
+      "blocks_checked": 5,
+      "errors": 0
+    }
+  },
+  {
+    "id": "aa650066-b389-438e-85da-9b0aa50b2a37",
+    "timestamp": "2026-10-26T10:08:47.449Z",
+    "action": "lab_create",
+    "outcome": "success",
+    "details": {
+      "session_id": "8531debc-e1e6-4f87-a4dd-ece7bfe7f468"
+    }
+  },
+  {
+    "id": "ce1f4f68-284a-49e7-bfb0-c231a848df53",
+    "timestamp": "2026-10-26T10:08:50.120Z",
+    "action": "lab_tamper",
+    "outcome": "success",
+    "details": {
+      "session_id": "8531debc-e1e6-4f87-a4dd-ece7bfe7f468",
+      "mode": "change_amount",
+      "block": 1,
+      "verification_valid": false
+    }
+  },
+  {
+    "id": "7ceb8ef7-cabb-411d-95cb-3682f82c2a9f",
+    "timestamp": "2026-10-26T10:08:53.512Z",
+    "action": "lab_verify",
+    "outcome": "failure",
+    "details": {
+      "session_id": "8531debc-e1e6-4f87-a4dd-ece7bfe7f468",
+      "errors": 2
+    }
+  },
+  {
+    "id": "95469efb-71ac-4248-b944-86fda6d021ad",
+    "timestamp": "2026-10-26T10:12:53.115Z",
+    "action": "verify",
+    "outcome": "success",
+    "details": {
+      "blocks_checked": 5,
+      "errors": 0
+    }
+  },
+  {
+    "id": "12a3f9d6-b58e-4e28-a20f-5a0a76ef7d1c",
+    "timestamp": "2026-10-26T10:13:21.615Z",
+    "action": "transaction_create",
+    "outcome": "success",
+    "details": {
+      "transaction_id": "1243",
+      "block": 5
+    }
+  },
+  {
+    "id": "4b86e2ec-ac14-4f42-bc14-57eef056b084",
+    "timestamp": "2026-10-26T10:13:30.969Z",
+    "action": "lab_tamper",
+    "outcome": "success",
+    "details": {
+      "session_id": "8531debc-e1e6-4f87-a4dd-ece7bfe7f468",
+      "mode": "change_amount",
+      "block": 4,
+      "verification_valid": false
+    }
+  },
+  {
+    "id": "30acc5ca-ea99-4278-8136-e804e5cf0683",
+    "timestamp": "2026-10-26T10:13:32.536Z",
+    "action": "lab_verify",
+    "outcome": "failure",
+    "details": {
+      "session_id": "8531debc-e1e6-4f87-a4dd-ece7bfe7f468",
+      "errors": 4
+    }
+  },
+  {
+    "id": "4f91fe2e-7a25-47cc-90e4-758accd81ac2",
+    "timestamp": "2026-10-26T10:13:33.887Z",
+    "action": "lab_create",
+    "outcome": "success",
+    "details": {
+      "session_id": "d4ebe6d1-9b9e-4c61-9d4b-491b4c71809f"
+    }
+  },
+  {
+    "id": "12c54530-4a46-4c55-8edd-99d29392acbb",
+    "timestamp": "2026-10-26T10:13:36.664Z",
+    "action": "lab_tamper",
+    "outcome": "success",
+    "details": {
+      "session_id": "d4ebe6d1-9b9e-4c61-9d4b-491b4c71809f",
+      "mode": "change_supplier",
+      "block": 1,
+      "verification_valid": false
+    }
+  },
+  {
+    "id": "4de32a58-f3b9-4040-9b8a-98c3119f3f61",
+    "timestamp": "2026-10-26T10:13:37.230Z",
+    "action": "lab_verify",
+    "outcome": "failure",
+    "details": {
+      "session_id": "d4ebe6d1-9b9e-4c61-9d4b-491b4c71809f",
+      "errors": 2
+    }
+  },
+  {
+    "id": "18a695ce-6a79-4e5d-b1c8-1eb396599b37",
+    "timestamp": "2026-10-26T10:13:46.351Z",
+    "action": "lab_tamper",
+    "outcome": "success",
+    "details": {
+      "session_id": "d4ebe6d1-9b9e-4c61-9d4b-491b4c71809f",
+      "mode": "change_supplier",
+      "block": 1,
+      "verification_valid": false
+    }
+  },
+  {
+    "id": "c793e66c-c7ba-4a66-a8e2-c4cc3c5a8682",
+    "timestamp": "2026-10-26T10:13:46.847Z",
+    "action": "lab_verify",
+    "outcome": "failure",
+    "details": {
+      "session_id": "d4ebe6d1-9b9e-4c61-9d4b-491b4c71809f",
+      "errors": 2
+    }
+  },
+  {
+    "id": "83a5bbdd-c676-4818-bff9-cfb268f80746",
+    "timestamp": "2026-10-26T10:13:47.184Z",
+    "action": "lab_verify",
+    "outcome": "failure",
+    "details": {
+      "session_id": "d4ebe6d1-9b9e-4c61-9d4b-491b4c71809f",
+      "errors": 2
+    }
+  },
+  {
+    "id": "aee1d925-4fd4-42ed-9009-33ace7694ee0",
+    "timestamp": "2026-10-26T10:13:52.380Z",
+    "action": "simulation_run",
+    "outcome": "success",
+    "details": {
+      "simulation_id": "fdd10ba8-b80d-4422-a498-307f2383ecb1",
+      "blocks": 8,
+      "difficulty": 1
+    }
+  },
+  {
+    "id": "f54a69f6-31a4-49b3-a99e-55ff3bd96325",
+    "timestamp": "2026-10-26T10:16:56.634Z",
+    "action": "verify",
+    "outcome": "success",
+    "details": {
+      "blocks_checked": 6,
+      "errors": 0
+    }
+  },
+  {
+    "id": "90e00cdd-0f1a-416f-83ef-5d8912a1ded4",
+    "timestamp": "2026-10-26T10:17:01.512Z",
+    "action": "verify",
+    "outcome": "success",
+    "details": {
+      "blocks_checked": 6,
+      "errors": 0
+    }
+  },
+  {
+    "id": "0feaebf8-0d29-4e51-83dc-cb86b946d1ec",
+    "timestamp": "2026-10-26T10:17:01.735Z",
+    "action": "verify",
+    "outcome": "success",
+    "details": {
+      "blocks_checked": 6,
+      "errors": 0
+    }
+  },
+  {
+    "id": "07874248-4f6b-4f1f-843a-8109ef3d4d30",
+    "timestamp": "2026-10-26T10:17:01.943Z",
+    "action": "verify",
+    "outcome": "success",
+    "details": {
+      "blocks_checked": 6,
+      "errors": 0
+    }
+  },
+  {
+    "id": "c6afb383-d2b4-411a-bec9-cf38e7a2a788",
+    "timestamp": "2026-10-26T10:17:07.832Z",
+    "action": "verify",
+    "outcome": "success",
+    "details": {
+      "blocks_checked": 6,
+      "errors": 0
+    }
+  },
+  {
+    "id": "694e1ed8-8509-46e7-b40a-29f154d94b62",
+    "timestamp": "2026-10-26T10:17:09.117Z",
+    "action": "verification_export",
+    "outcome": "success",
+    "details": {
+      "valid": true
+    }
+  },
+  {
+    "id": "c49a40ec-80ad-4a7b-ab53-31a765c1a2d1",
+    "timestamp": "2026-10-26T10:18:54.165Z",
+    "action": "lab_create",
+    "outcome": "success",
+    "details": {
+      "session_id": "78bb4fc5-81b2-4763-835d-ed5ab1991a3b"
+    }
+  },
+  {
+    "id": "40d85ac4-9457-4d6e-9e59-ca4325c0ec4e",
+    "timestamp": "2026-10-26T10:18:56.651Z",
+    "action": "lab_tamper",
+    "outcome": "success",
+    "details": {
+      "session_id": "78bb4fc5-81b2-4763-835d-ed5ab1991a3b",
+      "mode": "change_amount",
+      "block": 3,
+      "verification_valid": false
+    }
+  },
+  {
+    "id": "4acb19a0-75b9-4240-83e0-bfa5fc6e96b4",
+    "timestamp": "2026-10-26T10:18:59.010Z",
+    "action": "verify",
+    "outcome": "success",
+    "details": {
+      "blocks_checked": 6,
+      "errors": 0
+    }
+  },
+  {
+    "id": "81916179-e74a-4d34-b4aa-296ae7aa7b8b",
+    "timestamp": "2026-10-26T10:19:00.330Z",
+    "action": "verify",
+    "outcome": "success",
+    "details": {
+      "blocks_checked": 6,
+      "errors": 0
+    }
+  },
+  {
+    "id": "07f5b529-9f0f-4e0c-9b69-31101850b5ac",
+    "timestamp": "2026-10-26T10:19:02.815Z",
+    "action": "verify",
+    "outcome": "success",
+    "details": {
+      "blocks_checked": 6,
+      "errors": 0
+    }
+  },
+  {
+    "id": "82ae75e2-9117-4a44-a1ef-56fdd636c629",
+    "timestamp": "2026-10-26T10:19:03.040Z",
+    "action": "verify",
+    "outcome": "success",
+    "details": {
+      "blocks_checked": 6,
+      "errors": 0
+    }
+  },
+  {
+    "id": "a0952e38-52ec-493b-9ad3-b43619ca9645",
+    "timestamp": "2026-10-26T10:19:03.201Z",
+    "action": "verify",
+    "outcome": "success",
+    "details": {
+      "blocks_checked": 6,
+      "errors": 0
+    }
+  },
+  {
+    "id": "9ca7e7d7-f6e5-464e-bcc0-7fde27d06ac6",
+    "timestamp": "2026-10-26T10:19:03.409Z",
+    "action": "verify",
+    "outcome": "success",
+    "details": {
+      "blocks_checked": 6,
+      "errors": 0
+    }
+  },
+  {
+    "id": "c2ee9041-acb9-4bb3-8a2a-3e3bbbe50120",
+    "timestamp": "2026-10-26T10:19:05.962Z",
+    "action": "lab_tamper",
+    "outcome": "success",
+    "details": {
+      "session_id": "78bb4fc5-81b2-4763-835d-ed5ab1991a3b",
+      "mode": "change_amount",
+      "block": 3,
+      "verification_valid": false
+    }
+  },
+  {
+    "id": "fc1ec852-b833-41fb-9a00-36465970aeca",
+    "timestamp": "2026-10-26T10:19:06.506Z",
+    "action": "lab_verify",
+    "outcome": "failure",
+    "details": {
+      "session_id": "78bb4fc5-81b2-4763-835d-ed5ab1991a3b",
+      "errors": 2
+    }
+  },
+  {
+    "id": "a1b09b4c-46cd-4641-9c17-17d3e08d9139",
+    "timestamp": "2026-10-26T10:19:31.867Z",
+    "action": "simulation_run",
+    "outcome": "success",
+    "details": {
+      "simulation_id": "24aaebd8-ad1d-4929-88eb-063304b578e6",
+      "blocks": 4,
+      "difficulty": 3
+    }
+  }
+]

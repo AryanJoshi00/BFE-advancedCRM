@@ -1,0 +1,6 @@
+__pycache__/
+.venv/
+*.pyc
+ledger.json
+suppliers.json
+audit.json

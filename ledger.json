@@ -1,0 +1,168 @@
+[
+  {
+    "index": 0,
+    "version": 1,
+    "timestamp": "2026-10-26T10:07:14.657Z",
+    "previous_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+    "transactions": [
+      {
+        "id": "GENESIS-ERM",
+        "type": "GENESIS",
+        "message": "ERM Secured Business Records initialized"
+      }
+    ],
+    "merkle_root": "8c60fe4011c9215a264158d824ae6817f81037977c6e2deddfd4787292d8f650",
+    "nonce": 0,
+    "difficulty": 0,
+    "metadata": {
+      "created_by": "ERM",
+      "purpose": "genesis"
+    },
+    "hash": "c55bbed3f6d0f0f345be6d0a8feffffa2f3b984a2f2cdac9904edee8825e5931",
+    "mining": {
+      "attempts": 1,
+      "elapsed_ms": 0.034
+    }
+  },
+  {
+    "index": 1,
+    "version": 1,
+    "timestamp": "2026-10-26T10:07:14.657Z",
+    "previous_hash": "c55bbed3f6d0f0f345be6d0a8feffffa2f3b984a2f2cdac9904edee8825e5931",
+    "transactions": [
+      {
+        "id": "PO-1001",
+        "type": "Purchase Order",
+        "supplier": "Apex Components",
+        "amount": 125000,
+        "status": "Approved",
+        "department": "Procurement",
+        "description": "Component procurement"
+      }
+    ],
+    "merkle_root": "430ff8284d55e8c7f9c5fe92ff91591944095c5fd5877f5d7904a4e87cbf8083",
+    "nonce": 0,
+    "difficulty": 0,
+    "metadata": {
+      "created_by": "ERM educational prototype"
+    },
+    "hash": "41bb916e8ab5cc8f42f98dbdce155c4a0b84c70b4d7996e1f53a9354881015b4",
+    "mining": {
+      "attempts": 1,
+      "elapsed_ms": 0.023
+    }
+  },
+  {
+    "index": 2,
+    "version": 1,
+    "timestamp": "2026-10-26T10:07:14.657Z",
+    "previous_hash": "41bb916e8ab5cc8f42f98dbdce155c4a0b84c70b4d7996e1f53a9354881015b4",
+    "transactions": [
+      {
+        "id": "SH-1002",
+        "type": "Shipment",
+        "supplier": "Northstar Logistics",
+        "amount": 18500,
+        "status": "In Transit",
+        "department": "Operations",
+        "description": "Shipment tracking"
+      }
+    ],
+    "merkle_root": "5135f3dee21c721796987827b23c03eea46bb37a446322dcd7f0493075c79993",
+    "nonce": 0,
+    "difficulty": 0,
+    "metadata": {
+      "created_by": "ERM educational prototype"
+    },
+    "hash": "7a81ada29342687e905612702bb1f46a0bc20cb600de601ca2322e73ab690f6a",
+    "mining": {
+      "attempts": 1,
+      "elapsed_ms": 0.018
+    }
+  },
+  {
+    "index": 3,
+    "version": 1,
+    "timestamp": "2026-10-26T10:07:14.657Z",
+    "previous_hash": "7a81ada29342687e905612702bb1f46a0bc20cb600de601ca2322e73ab690f6a",
+    "transactions": [
+      {
+        "id": "INV-1003",
+        "type": "Invoice",
+        "supplier": "GreenLeaf Packaging",
+        "amount": 42000,
+        "status": "Pending",
+        "department": "Finance",
+        "description": "Packaging invoice"
+      }
+    ],
+    "merkle_root": "91344bc251b4a3f23cbc3cee9a02969a56ae86a3fa3295896ae0db0b4b4cca6f",
+    "nonce": 0,
+    "difficulty": 0,
+    "metadata": {
+      "created_by": "ERM educational prototype"
+    },
+    "hash": "dd9ff1e809878d47576394d2e0a4bde10ee0fe5b1aeef120590ee97839b51d56",
+    "mining": {
+      "attempts": 1,
+      "elapsed_ms": 0.017
+    }
+  },
+  {
+    "index": 4,
+    "version": 1,
+    "timestamp": "2026-10-26T10:07:14.657Z",
+    "previous_hash": "dd9ff1e809878d47576394d2e0a4bde10ee0fe5b1aeef120590ee97839b51d56",
+    "transactions": [
+      {
+        "id": "PAY-1004",
+        "type": "Payment",
+        "supplier": "Apex Components",
+        "amount": 75000,
+        "status": "Completed",
+        "department": "Finance",
+        "description": "Supplier payment"
+      }
+    ],
+    "merkle_root": "a4581e0a9cebea49ada8a0cbf076bae42e4e989750d3cb768a99f1b87f689e02",
+    "nonce": 0,
+    "difficulty": 0,
+    "metadata": {
+      "created_by": "ERM educational prototype"
+    },
+    "hash": "f82489f2bb9d1c0499784333e3d046e68aee03fb63c86b6455ba36ab4ac51a63",
+    "mining": {
+      "attempts": 1,
+      "elapsed_ms": 0.016
+    }
+  },
+  {
+    "index": 5,
+    "version": 1,
+    "timestamp": "2026-10-26T10:13:21.609Z",
+    "previous_hash": "f82489f2bb9d1c0499784333e3d046e68aee03fb63c86b6455ba36ab4ac51a63",
+    "transactions": [
+      {
+        "id": "1243",
+        "type": "Purchase Order",
+        "supplier": "Apex Components",
+        "amount": 50002220.04,
+        "status": "Pending",
+        "department": "Procurement",
+        "description": "",
+        "created_at": "2026-10-26T10:13:21.609Z"
+      }
+    ],
+    "merkle_root": "175ca058c1513086218f4507ad8c26a2e0f46d4703564d4bb303b7ba1e9f1bb6",
+    "nonce": 0,
+    "difficulty": 0,
+    "metadata": {
+      "created_by": "ERM educational prototype"
+    },
+    "hash": "207bc32060822c98d5ae8a2b15e8ea321e9d7f0b4dae2aac5661ba95a982053b",
+    "mining": {
+      "attempts": 1,
+      "elapsed_ms": 0.06
+    }
+  }
+]
