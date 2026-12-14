@@ -1,6 +1,22 @@
+# Python
 __pycache__/
-.venv/
 *.pyc
+.venv/
+.venv_erm/
+venv/
+
+# Runtime data (regenerated on first run)
 ledger.json
 suppliers.json
 audit.json
+
+# Fabric downloads
+fabric/fabric-samples/
+fabric/bin/
+install-fabric.sh
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
